@@ -5,3 +5,5 @@ Array 전달 값은
 '${paramValues.interesting[1] }'<br>				
 '${paramValues.interesting[2] }'<br>
 '${paramValues.interesting[3] }'<br>
+전달 받는 곳으로 전송해주는 태그
+ <jsp:forward page = "xxx.jsp"> 
