@@ -4,6 +4,7 @@ Array 전달 값은
 '${paramValues.interesting[0] }'<br>
 '${paramValues.interesting[1] }'<br>				
 '${paramValues.interesting[2] }'<br>
-'${paramValues.interesting[3] }'<br>
-전달 받는 곳으로 전송해주는 태그 <br>
+'${paramValues.interesting[3] }'<br><br>
+
  <jsp:forward page = "xxx.jsp"> 
+현재 페이지에 들어온 요청을 다음 페이지로 보내는 기능  <br>
