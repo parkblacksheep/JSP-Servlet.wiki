@@ -6,5 +6,5 @@ Array 전달 값은
 '${paramValues.interesting[2] }'<br>
 '${paramValues.interesting[3] }'<br><br>
 
- <jsp:forward page = "xxx.jsp"> 
-현재 페이지에 들어온 요청을 다음 페이지로 보내는 기능  <br>
+ <jsp:forward page = "xxx.jsp">  <br>
+현재 페이지에 들어온 요청을 다음 페이지로 보내는 기능 
